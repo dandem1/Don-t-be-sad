@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff0f5" />
+  <meta name="description" content="Маленький куточок тепла для Ніки 💗" />
+  <title>Для Ніки 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><span>✦</span><span>♡</span><span>✧</span><span>♡</span><span>✦</span><span>✧</span></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="На початок">для Ніки <span>♡</span></a>
+    <button class="music-toggle" id="themeToggle" aria-label="Увімкнути нічний режим" title="Маленька магія">🌙 <span>нічна магія</span></button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="sparkle">✦</span> маленьке нагадування саме для тебе <span class="sparkle">✦</span></div>
+        <h1>Привіт, <em>Ніко!</em></h1>
+        <p class="hero-lead">Якщо сьогодні день трохи не такий —<br class="desktop"> це місце створене, щоб нагадати тобі дещо важливе.</p>
+        <div class="hero-note"><span class="note-heart">♡</span><span>Ти набагато чудовіша, ніж іноді тобі здається.</span></div>
+        <a class="primary-btn" href="#little-love">Мені потрібна порція тепла <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="Ілюстрація милого ведмедика з сердечком">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="floating-heart heart-a">♡</div><div class="floating-heart heart-b">✧</div><div class="floating-heart heart-c">♥</div>
+        <div class="bear-card"><div class="bear-ears"><i></i><i></i></div><div class="bear-face"><div class="bear-eyes"><b></b><b></b></div><div class="bear-blush blush-l"></div><div class="bear-blush blush-r"></div><div class="bear-nose"></div><div class="bear-mouth"></div></div><div class="bear-body"><div class="bear-paw paw-l"></div><div class="bear-paw paw-r"></div><div class="bear-heart">♥</div></div></div>
+        <div class="tiny-caption">обіймашка доставлена ♡</div>
+      </div>
+    </section>
+
+    <section class="section love-section" id="little-love">
+      <div class="section-heading"><span class="mini-label">ТРОХИ ДОБРОТИ</span><h2>Нагадування для тебе <span>♡</span></h2><p>Обери те, що зараз найбільше хочеться почути.</p></div>
+      <div class="compliment-card">
+        <div class="card-deco deco-left">✿</div><div class="quote-mark">“</div>
+        <p id="compliment">Твоя усмішка робить цей світ трішечки світлішим.</p>
+        <div class="quote-bottom"><span>з любов'ю, просто тому що ти — це ти</span><span>♡</span></div>
+        <div class="card-deco deco-right">✧</div>
+      </div>
+      <button class="soft-btn" id="newCompliment">Ще одне нагадування <span>↻</span></button>
+    </section>
+
+    <section class="section mood-section">
+      <div class="section-heading"><span class="mini-label">ЯК ТИ ТАМ?</span><h2>Який у тебе зараз настрій?</h2><p>Тут немає неправильних відповідей. Будь-який твій настрій — нормальний.</p></div>
+      <div class="mood-grid">
+        <button class="mood-card" data-mood="sunny"><span>☀️</span><b>Сонячний</b><small>все непогано!</small></button>
+        <button class="mood-card" data-mood="cloudy"><span>☁️</span><b>Трохи хмарно</b><small>буває і так</small></button>
+        <button class="mood-card" data-mood="rainy"><span>🌧️</span><b>Сумненький</b><small>хочу трішки тепла</small></button>
+        <button class="mood-card" data-mood="sleepy"><span>🌙</span><b>Хочу спатки</b><small>час відпочити</small></button>
+      </div>
+      <div class="mood-response" id="moodResponse" aria-live="polite">Обери свій настрій — я підготував дещо для тебе ♡</div>
+    </section>
+
+    <section class="section pocket-section">
+      <div class="pocket-card"><div class="pocket-icon">💌</div><div><span class="mini-label">ЛИСТ У ПОТРІБНИЙ МОМЕНТ</span><h2>Відкрий, коли треба</h2><p>Тут заховано маленьке повідомлення. Можливо, саме те, що треба почути сьогодні.</p></div><button class="open-letter" id="openLetter">Відкрити лист <span>↗</span></button></div>
+      <div class="letter" id="letter" hidden><div class="letter-top">для Ніки, від щирого серця ♡</div><p>Гей, Ніко. Не обов'язково завжди бути веселою, продуктивною чи робити вигляд, що все чудово. Ти маєш право на тихі дні, втому й паузи. Просто пам'ятай: ти важлива, ти класна, і попереду ще багато хороших моментів. Нехай сьогодні до тебе буде трохи більше ніжності. 🌷</p><span>обійми подумки — і видихни ♡</span></div>
+    </section>
+
+    <section class="section photo-section">
+      <div class="photo-teaser"><div class="photo-sticker">🤫</div><div><span class="mini-label">ОБЕРЕЖНО: МОЖЛИВИЙ СМІХ</span><h2>Тут є дещо секретне...</h2><p>Маленька пасхалка. Відкривати, коли хочеться посміятись 😌</p></div><button class="photo-button" id="openPhotos">Знайти пасхалку <span>♡</span></button></div>
+    </section>
+
+    <section class="final-note"><div class="final-stars">✦　♡　✧</div><h2>І ще одне, Ніко...</h2><p>Не забувай бути до себе доброю.<br>Ти заслуговуєш на все хороше. І навіть більше.</p><div class="final-heart">♡</div><span>кінець повідомлення, але не кінець хороших днів</span></section>
+  </main>
+
+  <footer>зроблено з теплом спеціально для Ніки <span>♥</span></footer>
+
+  <div class="modal" id="photoModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="photoTitle">
+    <div class="modal-backdrop" data-close="true"></div><div class="modal-panel"><button class="close-modal" id="closePhotos" aria-label="Закрити">×</button><div class="modal-emoji">📸</div><span class="mini-label">СЕКРЕТНА ФОТОЗОНА</span><h2 id="photoTitle">Ніка, тут тобі потрібно підняти настрій, щоб ти не сумувала)</h2><p class="photo-message">То ж, можеш подивитись, посміятись трошки, головне, щоб настрій піднявся, і ти себе добре почувала &lt;3</p><div class="photo-grid" id="photoGrid"></div><div class="gallery-footer">колекція серйозних і дуже серйозних фотографій 🤝</div></div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
